@@ -16,6 +16,6 @@
 </p>
   <h4>Próximos passos</h4>
   <p>
-    - Identificar todas as origens de dados e as suas disponibilidades
-    - Realizar definição de arquitetura orientada a micro serviços sob demanda
+    <li> Identificar todas as origens de dados e as suas disponibilidades </li>
+    <li> Realizar definição de arquitetura orientada a micro serviços sob demanda </li> 
   </p>
