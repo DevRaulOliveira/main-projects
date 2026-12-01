@@ -12,5 +12,10 @@
 
   <h3> Objetivo  </h3>
 <p>
-  O objetivo inicial é realizar a tabulação desses dados para consultas em multiplos contextos, além de realizar a implantação de metodos de segurança de dados de forma a possuir proteções para cenários de falhas. Além disso os dados terão um fluxo bem definido e com baixa latência de consumo. (a definir)
+  O objetivo inicial é realizar a tabulação desses dados para consultas em multiplos contextos, além de realizar a implantação de metodos de segurança de dados de forma a possuir proteções para cenários de falhas. Além disso os dados terão um fluxo bem definido e com baixa latência de consumo.
 </p>
+  <h4>Próximos passos</h4>
+  <p>
+    - Identificar todas as origens de dados e as suas disponibilidades
+    - Realizar definição de arquitetura orientada a micro serviços sob demanda
+  </p>
